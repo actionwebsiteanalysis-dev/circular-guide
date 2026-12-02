@@ -1,22 +1,19 @@
 # Action Circular Guide · Supplier hub
 
-A responsive supplier landing page, styled to match the Action Circular Guide.
+A responsive supplier hub, styled to match the Action Circular Guide.
 
 ## Destinations
 
-- Standalone walkthrough
-- ChatGPT
-- Copilot
-- Claude
+- **Copilot**: describe a product, choose a focus and prepare a guide-based question. Copy it and continue in your own Copilot account. Relevant guide references are included. No model is called from this website; form entries are not stored or transmitted automatically.
+- **Standalone walkthrough**: opens the separately hosted guided walkthrough.
+- **ChatGPT** and **Claude**: currently placeholder links on the hub.
 
-All four destinations are placeholders. Selecting one opens a “Coming soon” notification. No AI service, sign-in or API is connected.
-
-## Update the links
+## Update the hub links
 
 Edit the matching `data-url=""` attribute in `index.html` to the final URL. The page activates that destination automatically.
 
 ## Hosting
 
-GitHub Pages publishes the `main` branch, repository root (`/`). The page is self-contained: all CSS, JavaScript and SVG artwork are inline. No dependencies or build step are needed to host it.
+GitHub Pages publishes `main`, repository root (`/`). Both HTML pages are self-contained: CSS, JavaScript and SVG artwork are inline. No dependencies or build step are needed to host them.
 
-The full guide, internal source documents, private supplier data and credentials are not included.
+The full PDF, internal source documents, private supplier data and credentials are not included. Copilot guide references link to the separately published guide.
