@@ -4,16 +4,30 @@ A responsive supplier hub, styled to match the Action Circular Guide.
 
 ## Destinations
 
-- **Copilot**: describe a product, choose a focus and prepare a guide-based question. Copy it and continue in your own Copilot account. Relevant guide references are included. No model is called from this website; form entries are not stored or transmitted automatically.
-- **Standalone walkthrough**: opens the separately hosted guided walkthrough.
-- **ChatGPT** and **Claude**: currently placeholder links on the hub.
+- **Standalone walkthrough**: find your product type and explore the circularity strategies.
+- **Explore with AI** (`ai/`): describe your product and prepare a guide-based question. Review and copy it (or download it as a .txt file for assistants that accept uploads), then paste it into your preferred AI assistant using your own account. A button fills in an example, and a link points to the walkthrough for choosing a strategy. Relevant guide references and a link to the separately published PDF are included.
 
-## Update the hub links
+The former `copilot/` address redirects to `ai/`. Separate provider cards have been removed.
 
-Edit the matching `data-url=""` attribute in `index.html` to the final URL. The page activates that destination automatically.
+No model, sign-in or AI API is embedded. The builder does not store form entries, include them in URLs or send them automatically. Your chosen AI service handles the conversation under your own account and usage limits.
+
+## Build and preview
+
+Requires Python 3; no dependencies.
+
+```sh
+python3 build.py
+python3 -m http.server 8765 --bind 127.0.0.1 --directory publish
+```
+
+Open http://127.0.0.1:8765/. The build creates `publish/index.html`, `publish/ai/index.html`, `publish/copilot/index.html` (redirect), and `publish/README.md`. These four public files are published in `repository/`.
 
 ## Hosting
 
-GitHub Pages publishes `main`, repository root (`/`). Both HTML pages are self-contained: CSS, JavaScript and SVG artwork are inline. No dependencies or build step are needed to host them.
+GitHub Pages publishes `main`, repository root (`/`). Both application pages are self-contained: CSS, JavaScript and SVG artwork are inline. No dependencies or build step are needed to host them.
 
-The full PDF, internal source documents, private supplier data and credentials are not included. Copilot guide references link to the separately published guide.
+Only public website files belong in the repository. The full guide PDF is hosted in the separately published walkthrough; internal notes, supplier information and credentials are excluded from this repository.
+
+## Visual identity
+
+The page follows the Action Circular Guide: deep blue, cyan, white, the original vector Action logo and the four strategy accents. No external fonts are loaded. The four strategy labels provide context rather than navigation.
