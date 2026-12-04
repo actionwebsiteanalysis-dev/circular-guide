@@ -35,3 +35,7 @@ The page follows the Action Circular Guide: deep blue, cyan, white, the original
 ## Navigation
 
 The AI page has homepage links above and below the form, links to the walkthrough and guide map, and a visible Back to my route link when opened from a completed walkthrough. Only validated generic route parameters are accepted; product text is never included. Links into the questionnaire retain the chosen product type and scope. The retired Copilot URL continues to redirect to the general AI page. The PDF remains hosted in the walkthrough repository and opens separately.
+
+## Final guide (4 December 2026)
+
+The AI page uses the final37page Circular Guide. The canonical PDF is in the walkthrough repository at `guide/Circular-Report-Action.pdf`. Main strategy chapter numbers remain unchanged; the former durability appendix has been removed. The prompt names the final edition rather than3.1.
