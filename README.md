@@ -31,3 +31,7 @@ Only public website files belong in the repository. The full guide PDF is hosted
 ## Visual identity
 
 The page follows the Action Circular Guide: deep blue, cyan, white, the original vector Action logo and the four strategy accents. No external fonts are loaded. The four strategy labels provide context rather than navigation.
+
+## Navigation
+
+The AI page has homepage links above and below the form, links to the walkthrough and guide map, and a visible Back to my route link when opened from a completed walkthrough. Only validated generic route parameters are accepted; product text is never included. Links into the questionnaire retain the chosen product type and scope. The retired Copilot URL continues to redirect to the general AI page. The PDF remains hosted in the walkthrough repository and opens separately.
